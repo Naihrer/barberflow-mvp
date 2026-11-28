@@ -22,7 +22,9 @@ npm install
 npm run dev
 ```
 
-## Deploy (Vercel)
-1. Suba este projeto para um repositório no GitHub.
-2. Importe o repositório na [Vercel](https://vercel.com) (preset **Vite** detectado automaticamente).
-3. Clique em **Deploy**.
+## Acesso ao Sistema (MVP Online)
+- **Aplicação hospedada:** [Cole aqui o link gerado pela Vercel]
+- **Credenciais de Teste (ou use a barra de Acesso Rápido no topo da tela):**
+  - **Cliente:** `cliente@barberflow.com` | Senha: `123`
+  - **Barbeiro:** `carlos@barberflow.com` | Senha: `123`
+  - **Administrador:** `admin@barberflow.com` | Senha: `123`
