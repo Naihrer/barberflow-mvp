@@ -23,7 +23,7 @@ npm run dev
 ```
 
 ## Acesso ao Sistema (MVP Online)
-- **Aplicação hospedada:** [Cole aqui o link gerado pela Vercel]
+- **Aplicação hospedada:** https://barberflow-mvp-one.vercel.app/
 - **Credenciais de Teste (ou use a barra de Acesso Rápido no topo da tela):**
   - **Cliente:** `cliente@barberflow.com` | Senha: `123`
   - **Barbeiro:** `carlos@barberflow.com` | Senha: `123`
